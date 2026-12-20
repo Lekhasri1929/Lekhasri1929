@@ -130,7 +130,6 @@ Tech: SystemVerilog.
 - 📧 Email: blekhasri6@gmail.com
 - 💻 GitHub: [@Lekhasri1929](https://github.com/Lekhasri1929)
 - 💼 LinkedIn: https://www.linkedin.com/in/lekha-sri-b-97705a309
--     Ph no . 6305956143 
 
 💡 My Developer Mindset
 
